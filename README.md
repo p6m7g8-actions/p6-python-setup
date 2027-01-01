@@ -1,6 +1,6 @@
-# p6m7g8-actions/python-setup
+# p6m7g8-actions/p6-python-setup
 
-- [p6m7g8-actions/python-setup](#p6m7g8-actionspython-setup)
+- [p6m7g8-actions/p6-python-setup](#p6m7g8-actionsp6-python-setup)
   - [Usage](#usage)
 
 ## Usage

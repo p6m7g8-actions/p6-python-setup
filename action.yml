@@ -33,7 +33,7 @@ runs:
           pip install uv
         else
           echo "::warning title=No uv.lock found::No uv.lock in $(pwd); skipping uv and dependency install."
-          echo "python-setup installed Python only; no project dependencies were installed."
+          echo "p6-python-setup installed Python only; no project dependencies were installed."
           echo "If you expected dependencies to be installed:"
           echo "  * check out the repository before this action runs, and"
           echo "  * commit a uv.lock (generate one with 'uv lock')."
